@@ -1,6 +1,6 @@
-import { MaterialCommunityIcons } from '@expo/vector-icons';
 import React, { useEffect, useRef } from 'react';
-import { Animated, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { View, Text, StyleSheet, Animated, TouchableOpacity } from 'react-native';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 
 export default function HomeScreen() {
   const scaleAnim = useRef(new Animated.Value(1)).current;
@@ -40,10 +40,10 @@ export default function HomeScreen() {
   return (
     <View style={styles.container}>
       <Animated.View style={[styles.card, { transform: [{ scale: scaleAnim }] }]}>
-        <MaterialCommunityIcons name="heart-pulse" size={70} color="#460c0c" />
+        <MaterialCommunityIcons name="heart-pulse" size={70} color="#fff" />
 
         <Text style={styles.title}>Calculadora IMC</Text>
-        <Text style={styles.subtitle}>Vamos cuidar da sua saúde ❤️</Text>
+        <Text style={styles.subtitle}>Vamos cuidar da sua saúde 💙</Text>
 
         <TouchableOpacity style={styles.button} onPress={handlePress}>
           <Text style={styles.buttonText}>Começar</Text>
@@ -56,12 +56,12 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#460c0c',
+    backgroundColor: '#6C5CE7',
     alignItems: 'center',
     justifyContent: 'center',
   },
   card: {
-    backgroundColor: '#ffefd7',
+    backgroundColor: '#A29BFE',
     width: '85%',
     padding: 30,
     borderRadius: 25,
@@ -71,18 +71,18 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 26,
     fontWeight: 'bold',
-    color: '#460c0c',
+    color: '#fff',
     marginTop: 15,
   },
   subtitle: {
     fontSize: 16,
-    color: '#460c0c',
+    color: '#f5f6fa',
     marginVertical: 10,
     textAlign: 'center',
   },
   button: {
     marginTop: 20,
-    backgroundColor: '#460c0c',
+    backgroundColor: '#fff',
     paddingVertical: 12,
     paddingHorizontal: 35,
     borderRadius: 20,
@@ -90,8 +90,6 @@ const styles = StyleSheet.create({
   buttonText: {
     fontSize: 16,
     fontWeight: 'bold',
-    color: '#ffefd7',
+    color: '#6C5CE7',
   },
 });
-
-//SenaiSesi

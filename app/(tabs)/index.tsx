@@ -93,3 +93,5 @@ const styles = StyleSheet.create({
     color: '#ffefd7',
   },
 });
+
+//SenaiSesi
